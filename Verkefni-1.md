@@ -15,6 +15,6 @@
 
 > * Project er safn af skrám og möppum sem þarf að opna til að keyra eða vinna með leikinn
 
-> * Hierarchy er
+> * Hierarchy heldur utan um öll GameObject í núverandi senu og heldur utan um það á meðan þeirri senu stendur yfir. 
 
-> * Inspector er
+> * Inspector stjórnar lögun, stærð og staðsetningu hlutsins sem er verið að búa til eða vinna með.  Hægt er að breita nánast öllu sem hægt er að breita um hlutinn þar inni.
