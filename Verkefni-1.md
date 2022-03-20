@@ -18,3 +18,5 @@
 > * Hierarchy heldur utan um öll GameObject í núverandi senu og heldur utan um það á meðan þeirri senu stendur yfir. 
 
 > * Inspector stjórnar lögun, stærð og staðsetningu hlutsins sem er verið að búa til eða vinna með.  Hægt er að breita nánast öllu sem hægt er að breita um hlutinn þar inni.
+
+https://youtu.be/I-8s-6CSjb4
